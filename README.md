@@ -1,4 +1,4 @@
-# Python Scripts for Systematic Literature Review (SLR)
+# SLR-Data-Processing-and-Reproducibility / Merg and Deduplication
 
 ## Overview
 This repository contains the Python scripts developed and used for data processing, cleaning, deduplication, screening support, and structured extraction in a systematic literature review (SLR) study.
